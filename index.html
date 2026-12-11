@@ -6,11 +6,22 @@
 <meta name="theme-color" content="#090a10">
 <title>Cruiz Entertainment · Edvin Cruiz</title>
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/front.css">
+<script defer src="assets/string.js"></script>
 </head>
-<body>
-<header><a class="brand" href="./index.html">CRUIZ<span>ENTERTAINMENT</span></a><nav><a href="#lively">Lively</a> <a href="#youtube">YouTube-tema</a> <a href="https://github.com/59notna">GitHub ↗</a></nav></header>
+<body class="front">
+<header><a class="brand" href="./index.html">CRUIZ<span>ENTERTAINMENT</span></a><nav><a href="#projekt">Projekt</a><a href="#lively">Lively</a> <a href="#youtube">YouTube-tema</a> <a href="https://github.com/59notna">GitHub ↗</a></nav></header>
 <main>
-<section class="hero" aria-labelledby="artist"><img src="assets/portrait.png" alt="Digitalt porträtt i cyan och magenta"><div class="hero-copy"><p class="kicker">Cruiz Entertainment</p><h1 id="artist">Edvin<br><em>Cruiz.</em></h1><a class="button" href="#projekt">Utforska projekt ↓</a></div></section>
+<section class="hero" aria-labelledby="artist"><img src="assets/portrait.png" alt="Digitalt porträtt i cyan och magenta"><div class="hero-copy"><p class="kicker">Musik &amp; visuell design</p><h1 id="artist">Edvin<br><em>Cruiz<span>.</span></em></h1>
+<button class="string" hidden aria-label="Spela en ton med mellanslag eller dra i strängen">
+  <svg viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M5 40 L200 40 L395 40"/>
+    <circle cx="5" cy="40" r="4"/><circle cx="395" cy="40" r="4"/>
+    <circle id="pick" cx="200" cy="40" r="7"/>
+  </svg>
+  <span>Dra och släpp för ljud</span>
+</button>
+<a class="button" href="#projekt">Utforska projekt <span>↓</span></a></div></section>
 <section id="projekt"><h2>Utvalda projekt</h2><div class="grid">
 <article><p class="kicker">Musik</p><h3>VYBE</h3><p>En musikvisualiserare där ljudet från en lokal fil styr grafiken.</p></article>
 <article><p class="kicker">Streaming</p><h3>Cruiz Overlay</h3><p>Tre scener för Streamlabs med neonporträtt, rörlig bakgrund och en ram för livesändningen.</p></article>

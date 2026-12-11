@@ -1,0 +1,39 @@
+.front{background:#05060a;color:#f6f7fb;--cyan:#59edff;--pink:#ff409c}
+.front header{padding:1.55rem 0;border-bottom:1px solid #ffffff24}
+.front nav a{text-decoration:none;font-weight:600;font-size:.95rem}
+.front nav a:hover,.front h1 span{color:var(--pink)}
+.front .brand{letter-spacing:-.03em}
+.front .brand span{font-size:.57rem;letter-spacing:.18em}
+.front .hero{border:0;align-items:center;overflow:visible}
+.front .hero img{width:75%;object-position:center 47%;mask-image:linear-gradient(to right,transparent,#000 36%)}
+.front .hero:before{background:linear-gradient(0deg,#05060a,transparent 16%,transparent 86%,#05060a),linear-gradient(270deg,#05060a,transparent 10%)}
+.front .hero-copy{padding:clamp(3rem,5vw,5rem) 0;width:fit-content}
+.front h1{font:900 clamp(5rem,11vw,10rem)/.84 "Arial Black",Arial,sans-serif;letter-spacing:-.085em;margin:.16em 0 0 -.045em}
+.front h1 em{font-style:italic}
+.front .button{border-radius:3rem;padding:.95rem 1.5rem}
+.front .button span{margin-left:1.2rem}
+.string{display:block;width:100%;height:90px;padding:0;position:relative;background:none;color:var(--cyan);border:0;touch-action:none;cursor:grab;margin-bottom:1rem}
+.string[hidden]{display:none}
+.string:active{cursor:grabbing}
+.string svg{display:block;width:100%;height:100%;overflow:visible;fill:currentColor;filter:drop-shadow(0 0 6px #39deef80)}
+.string path{fill:none;stroke:currentColor;stroke-width:2}
+#pick{fill:var(--pink)}
+.string span{position:absolute;bottom:4px;left:0;color:#b1b8c8;font:12px Consolas,monospace}
+.string:active span{opacity:0}
+.front h2,.front h3{font-family:Arial,sans-serif;letter-spacing:-.055em}
+.front article{background:linear-gradient(135deg,#141620,#090a10);border:1px solid #ffffff20;border-radius:20px;padding:1.5rem}
+.front article .kicker{margin-top:0}
+.front article:nth-child(2) .kicker{color:var(--pink)}
+.front article p:last-child{margin-bottom:0}
+.front .wallpaper-preview{border-radius:18px}
+@media(max-width:700px){
+ .front header{padding:1rem 0;gap:1rem;flex-wrap:wrap}
+ .front nav{gap:1rem}
+ .front nav a{font-size:.83rem}
+ .front .hero img{width:100%;height:auto;mask-image:linear-gradient(#000 60%,transparent)}
+ .front .hero-copy{padding:60vw 0 1.5rem;width:100%}
+ .front .hero:before{background:linear-gradient(0deg,#05060a 40%,transparent 65%)}
+ .front h1{font-size:21vw}
+ .front .grid{gap:1rem}
+ .front #projekt{padding-top:1.5rem}
+}
